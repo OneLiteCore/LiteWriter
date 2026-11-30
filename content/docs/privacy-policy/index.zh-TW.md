@@ -11,6 +11,10 @@ If you choose to use our Service, then you agree to the collection and use of in
 
 The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Lite Writer unless otherwise defined in this Privacy Policy.
 
+## Personal Information We Do Not Collect
+
+The App does not collect or upload your phone number, SMS messages, or contacts to servers operated by the App developer.
+
 ## Information Collection and Use
 
 For a better user experience, while you are using our Service, we may collect certain necessary operational data, which mainly includes:
@@ -24,20 +28,25 @@ When we upload such data, it is encrypted during transmission.
 
 ## Third-party services' privacy policies
 
-The app does use third-party services that may collect information used to identify you.
+The app does use third-party services that may collect information that is related to you.
 
-Link to the privacy policy of third-party service providers used by the app 
+Service|Privacy Police Link|Purpose or Remark
+-|-|-
+Google Play Services|[https://www.google.com/policies/privacy/](https://www.google.com/policies/privacy/)|To let the app interact with Google Play Framework
+Google Analytics for Firebase|[https://firebase.google.com/policies/analytics](https://firebase.google.com/policies/analytics)|Analyze anonymous app runtime performance
+Firebase Crashlytics|[https://firebase.google.com/support/privacy/](https://firebase.google.com/support/privacy/)|Analyze anonymous app runtime crashes
+Microsoft OneDrive|[https://www.microsoft.com/en-us/privacy/privacystatement](https://www.microsoft.com/en-us/privacy/privacystatement)|As one of cloud backup services for the app
+Dropbox|[https://www.dropbox.com/privacy](https://www.dropbox.com/privacy)|As one of cloud backup services for the app
+AdMob|[https://support.google.com/admob/answer/6128543?hl=en](https://support.google.com/admob/answer/6128543?hl=en)|To serve advertisements when user asks for it
+Unity Ads|[https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)|To serve advertisements when user asks for it
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
-- [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-- [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-- [Unity Ads](https://unity.com/legal/privacy-policy)
-    - If you want do delete your data collected by Unity Ads, you can contact them at [DPO@unity3d.com](mailto:DPO@unity3d.com)
+## User-Configured Backup Services (WebDAV, Samba, and IMAP)
 
-## Log Data
+The App supports backing up user data through standard file and communication protocols, including WebDAV, Samba (SMB), and IMAP. Users may configure these services by providing the relevant connection details, such as the server address, port number, username, and password, to authenticate with a WebDAV or Samba server they operate or choose, or with their selected email service provider.
 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+These credentials and connection details are used solely to establish an authenticated connection and perform the backup operations requested by the user. The App does not collect or upload these credentials or connection details to the App developer's servers or any servers operated by the App developer.
+
+Backup data is transmitted directly to the server or email service provider configured by the user. Users are responsible for selecting their backup destination and reviewing the applicable privacy policies and security practices of their chosen service providers.
 
 ## Cookies
 
